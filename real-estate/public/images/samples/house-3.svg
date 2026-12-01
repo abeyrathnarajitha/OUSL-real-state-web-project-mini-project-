@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c3e50"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g fill="rgba(255,255,255,0.12)">
+    <polygon points="400,95 220,230 580,230"/>
+    <rect x="255" y="230" width="290" height="175" rx="6"/>
+    <rect x="365" y="315" width="70" height="90" fill="rgba(255,255,255,0.25)"/>
+    <rect x="285" y="265" width="55" height="45" rx="4" fill="rgba(255,255,255,0.25)"/>
+    <rect x="460" y="265" width="55" height="45" rx="4" fill="rgba(255,255,255,0.25)"/>
+  </g>
+  <text x="400" y="445" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">Garden Villa</text>
+  <text x="400" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.85)" text-anchor="middle">Weligama, Sri Lanka</text>
+</svg>

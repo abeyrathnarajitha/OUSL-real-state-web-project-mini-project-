@@ -1,0 +1,111 @@
+/* My Property - Custom Stylesheet */
+
+:root {
+    --primary-navy: #1b2a4a;
+    --accent-teal: #0d9488;
+    --accent-teal-dark: #0f766e;
+    --light-bg: #f8fafc;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-brand-custom {
+    font-weight: 700;
+    font-size: 1.35rem;
+    color: #ffffff !important;
+    letter-spacing: 0.3px;
+}
+
+.navbar-custom {
+    background-color: var(--primary-navy);
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ffffff;
+}
+
+.btn-teal {
+    background-color: var(--accent-teal);
+    border-color: var(--accent-teal);
+    color: #ffffff;
+}
+
+.btn-teal:hover {
+    background-color: var(--accent-teal-dark);
+    border-color: var(--accent-teal-dark);
+    color: #ffffff;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #1b2a4a 0%, #0f4c5c 100%);
+    color: #ffffff;
+    padding: 4.5rem 0;
+    border-radius: 0 0 1.25rem 1.25rem;
+}
+
+.property-card {
+    border: none;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #ffffff;
+}
+
+.property-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.12);
+}
+
+.property-card-img {
+    height: 210px;
+    width: 100%;
+    object-fit: cover;
+    background-color: #e2e8f0;
+}
+
+.property-price {
+    color: var(--accent-teal);
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.property-detail-img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    background-color: #e2e8f0;
+}
+
+.feature-box {
+    background: #ffffff;
+    border-radius: 0.75rem;
+    padding: 1.75rem;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    height: 100%;
+}
+
+footer {
+    background-color: var(--primary-navy);
+    color: rgba(255, 255, 255, 0.8);
+}
